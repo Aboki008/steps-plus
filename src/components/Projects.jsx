@@ -23,6 +23,8 @@ const TAG_COLORS = {
   'Perplexity API': 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30',
   'Cloudflare':    'bg-amber-500/15 text-amber-300 border-amber-500/30',
   'Redis':         'bg-red-500/15 text-red-300 border-red-500/30',
+  'Node.js':       'bg-green-500/15 text-green-300 border-green-500/30',
+  'Laravel':       'bg-red-500/15 text-red-300 border-red-500/30',
 };
 
 const getTagClass = (tag) =>
@@ -88,17 +90,16 @@ const PROJECTS = [
   // 5. React / AI
   {
     category: 'ai',
-    badge:    { label: 'AI + CBT', icon: Bot },
-    title:    'TalentDev — Online Exams & CBT Platform',
+    badge:    { label: 'AI + Next.js', icon: Bot },
+    title:    'Student Chat-Bot — AI Study Assistant',
     description:
-      'AI-assisted CBT, online exams, assessment, and awarding platform for learners and training organisations. Includes exam workflows, result management, and AI assessment guidance via DeepSeek and Gemini APIs. Built using Cloudflare Workers, Redis, and Paystack.',
-    tags:     ['React', 'Next.js', 'Tailwind CSS', 'AI', 'DeepSeek API', 'Gemini API', 'Supabase', 'Cloudflare', 'Redis', 'Paystack'],
-    link:     'https://www.talentdev.online/',
+      'AI-powered chatbot built with Next.js for students, providing instant academic assistance, study guidance, and interactive Q&A.',
+    tags:     ['Next.js', 'React', 'Tailwind CSS', 'AI', 'Vercel'],
+    link:     'https://chat-bot-self-two-41.vercel.app/',
     gradient: 'from-emerald-600 via-teal-500 to-cyan-500',
     accent:   'border-emerald-500/40',
     glow:     'rgba(16,185,129,0.15)',
-    features: ['CBT exam engine', 'Result & award management', 'Admin dashboard'],
-    liveNote: true,
+    features: ['Student Q&A', 'Academic Support', 'Next.js App Router'],
   },
   // 6. PHP / Laravel
   {
@@ -142,19 +143,19 @@ const PROJECTS = [
     glow:     'rgba(34,197,94,0.12)',
     features: ['Member Records', 'Loan Management', 'Financial Reports'],
   },
-  // 9. PHP / Bootstrap
+  // 9. React / Node.js / Laravel
   {
     category: 'php',
-    badge:    { label: 'PHP + Bootstrap', icon: Code2 },
-    title:    'PlasuJalis — Journal Publishing Platform',
+    badge:    { label: 'React + Laravel', icon: Globe },
+    title:    'Menokraft Services — Corporate & HR Platform',
     description:
-      'Journal publishing website for academic and literary studies. Built with PHP and Bootstrap, featuring manuscript submission, peer review workflows, and editorial management.',
-    tags:     ['PHP', 'Bootstrap', 'MySQL'],
-    link:     'https://plasujalis.com/',
+      'Full-stack corporate platform for recruitment, outsourcing, corporate training, project management, and HR business solutions. Built with React.js, Node.js, and Laravel.',
+    tags:     ['React', 'Node.js', 'Laravel'],
+    link:     'https://menokraftservices.com/',
     gradient: 'from-amber-600 to-orange-500',
     accent:   'border-amber-500/40',
     glow:     'rgba(245,158,11,0.12)',
-    features: ['Journal Publishing', 'Peer Review', 'Editorial Management'],
+    features: ['React.js Frontend', 'Node.js & Laravel API', 'HR & Business Solutions'],
   },
 ];
 

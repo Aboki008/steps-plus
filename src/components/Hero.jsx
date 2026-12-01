@@ -144,7 +144,7 @@ const Hero = ({ darkMode }) => {
             variants={itemVariants}
             className="flex flex-wrap justify-center gap-2 mb-10"
           >
-            {['PHP', 'Laravel', 'Python', 'Next.js', 'WordPress', 'MySQL', 'API Design'].map((tech, i) => (
+            {['PHP', 'Laravel', 'Python', 'Next.js', 'Flutter', 'React Native', 'WordPress', 'MySQL', 'API Design'].map((tech, i) => (
               <motion.span
                 key={tech}
                 whileHover={{ scale: 1.08, borderColor: 'rgba(14,165,233,0.7)' }}

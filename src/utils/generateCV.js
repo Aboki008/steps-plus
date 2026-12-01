@@ -230,8 +230,8 @@ const generateCV = () => {
       skills: 'PHP, Laravel, Node.js, REST APIs, Database Design & Optimization'
     },
     {
-      category: 'Frontend Development',
-      skills: 'React, HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, TypeScript'
+      category: 'Frontend & Mobile Development',
+      skills: 'React, React Native, Flutter, HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, TypeScript'
     },
     {
       category: 'Databases',

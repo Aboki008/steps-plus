@@ -17,13 +17,15 @@ const SKILL_CATEGORIES = [
     ],
   },
   {
-    title:  'Frontend & Frameworks',
+    title:  'Frontend & Mobile',
     emoji:  '🎨',
     accent: 'border-indigo-500/30',
     dot:    '#6366f1',
     skills: [
       { name: 'Next.js',      level: 85 },
       { name: 'React',        level: 85 },
+      { name: 'React Native', level: 85 },
+      { name: 'Flutter',      level: 85 },
       { name: 'HTML/CSS',     level: 95 },
       { name: 'Tailwind CSS', level: 90 },
     ],

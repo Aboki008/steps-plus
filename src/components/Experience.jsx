@@ -18,13 +18,13 @@ const experiences = [
   },
   {
     company:    'Self-Employed / Project-Based',
-    position:   'Full Stack Developer / PHP Web Administrator',
+    position:   'Full Stack Developer Mobile and Web app',
     period:     '2018 – Present',
     location:   'Nigeria (Remote)',
     type:       'Self-Employed',
     description:
-      'Built and maintained websites and web systems for academic, educational, portfolio, and finance use cases. Developed backend systems with secure forms, user sessions, admin roles, API integrations, and reporting features.',
-    skills:     ['PHP', 'Laravel', 'Next.js', 'MySQL', 'WordPress', 'Tailwind CSS'],
+      'Built and maintained websites, mobile apps, and web systems for academic, educational, portfolio, and finance use cases. Developed backend systems with secure forms, user sessions, admin roles, API integrations, and reporting features.',
+    skills:     ['PHP', 'Laravel', 'Next.js', 'Flutter', 'React Native', 'MySQL', 'WordPress', 'Tailwind CSS'],
     color:      'text-emerald-600 dark:text-emerald-400',
     dot:        '#10b981',
   },
